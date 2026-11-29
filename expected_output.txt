@@ -1,0 +1,14 @@
+Default constructor: x=1, y=1, kind=horizontal, size=1, visible=true
+Parameter constructor: x=10, y=5, kind=horizontal, size=3, visible=true
+Copy constructor: x=10, y=5, kind=horizontal, size=3, visible=true
+Constructors and destructor: PASS
+Offsets, equality, validation and atomic updates: PASS
+Enter x y H/V size visible(0/1): Input: x=10, y=5, kind=horizontal, size=3, visible=true
+Copy + (4,-2): x=14, y=3, kind=horizontal, size=3, visible=true
+Original unchanged: true
+After += (-3,6): x=7, y=11, kind=horizontal, size=3, visible=true
+Hidden: x=7, y=11, kind=horizontal, size=3, visible=false
+Restored and changed: x=20, y=30, kind=vertical, size=15, visible=true
+cursor != initial: true
+Expected error: Move would leave positive int coordinate range
+Self-checks: PASS
